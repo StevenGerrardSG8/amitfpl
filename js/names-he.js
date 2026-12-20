@@ -489,6 +489,7 @@ export const PLAYER_NAMES_HE = {
   'Sadiki': 'סדיקי',
   'Saka': 'סאקה',
   'Sakamoto': 'סקאמוטו',
+  'Salia': 'סאליה',
   'Saliba': 'סאליבה',
   'Sanchez': 'סאנצ׳ס',
   'Sangaré': 'סנגארה',
