@@ -48,6 +48,7 @@ export const PLAYER_NAMES_HE = {
   'Aït-Nouri': 'אייט-נורי',
   'B.Badiashile': 'ב.בדיאשיל',
   'B.Fernandes': 'ב.פרננדש',
+  'Bahoya': 'באויה',
   'Bailey': 'ביילי',
   'Bajcetic': 'באיצ׳טיץ׳',
   'Bakwa': 'באקווה',
