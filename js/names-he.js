@@ -223,6 +223,7 @@ export const PLAYER_NAMES_HE = {
   'Gomez': 'גומס',
   'Goretzka': 'גורצקה',
   'Gourna-Douath': 'גורנה-דואת׳',
+  'Gozo': 'גוזו',
   'Gravenberch': 'חרפנברך',
   'Gray': 'גריי',
   'Grealish': 'גריליש',
