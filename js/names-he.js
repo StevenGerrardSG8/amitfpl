@@ -5,6 +5,7 @@ export const PLAYER_NAMES_HE = {
   'A.Becker': 'א.בקר',
   'A.García': 'א.גארסיה',
   'A.Murphy': 'א.מרפי',
+  'Aarons': 'ארונס',
   'Aaronson': 'ארונסון',
   'Abbott': 'אבוט',
   'Abraham': 'אברהם',
